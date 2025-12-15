@@ -94,6 +94,34 @@ def main():
         print(f"Error importing test_scenarios: {e}")
         traceback.print_exc()
     
+    # MVP Universal Tests (Hardware-Anchored Event Lattice)
+    try:
+        from tests.test_mvp_universal import (
+            TestTEEAnchor, 
+            TestEventBlock, 
+            TestEventChain,
+            TestUniversalStateVM,
+            TestMVPUniversalIntegration,
+            TestSimulationScenarios
+        )
+        print("\n" + "-" * 40)
+        print("MVP Universal Tests")
+        print("-" * 40)
+        for cls in [
+            TestTEEAnchor, 
+            TestEventBlock, 
+            TestEventChain,
+            TestUniversalStateVM,
+            TestMVPUniversalIntegration,
+            TestSimulationScenarios
+        ]:
+            p, f = run_test_class(cls)
+            total_passed += p
+            total_failed += f
+    except Exception as e:
+        print(f"Error importing test_mvp_universal: {e}")
+        traceback.print_exc()
+    
     # Summary
     print("\n" + "=" * 60)
     print(f"Results: {total_passed} passed, {total_failed} failed")
