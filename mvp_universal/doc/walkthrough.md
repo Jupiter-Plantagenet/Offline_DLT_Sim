@@ -2,7 +2,7 @@
 
 ## Summary
 
-Successfully implemented a **Universal Offline State Machine** MVP that enables secure, verifiable operations without internet connectivity. The system uses a Hardware-Anchored Event Lattice architecture with simulated Trusted Execution Environments (TEEs).
+A **Universal Offline State Machine** MVP that enables secure, verifiable operations without internet connectivity. The system uses a Hardware-Anchored Event Lattice architecture with simulated Trusted Execution Environments (TEEs).
 
 ## Files Created
 
